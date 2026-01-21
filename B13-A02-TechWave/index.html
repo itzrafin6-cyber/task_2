@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+
+    <title>Assignment-2</title>
+</head>
+<body class="bg-[#1a0b2e] font-['Inter']">
+    <nav >
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-5">
+                <div>
+                    <a href="#" class="text-white text-xl sm:text-3xl font-bold"><span class="">Tech</span><span class="bg-[linear-gradient(to_right,rgba(247,233,63,1),rgba(251,9,180,1),rgba(145,0,248,1))] bg-clip-text text-transparent">Wave</span> </a>
+                </div>
+                <ul class="hidden sm:flex text-[#ec526c] text-[18px]">
+                    <li><a href="#" class="p-3"> About </a></li>
+                    <li><a href="#" class="p-3"> Episodes </a></li>
+                    <li><a href="#" class="p-3"> Host </a></li>
+                </ul>
+                <button class="hidden sm:flex px-6 py-3 rounded-4xl font-bold text-white
+               bg-[linear-gradient(to_right,rgba(247,233,63,1),rgba(251,9,180,1),rgba(145,0,248,1))]"> Subcribe<i class="fa-solid fa-arrow-right-long"></i></button>
+                <div class="sm:hidden flex flex-col-reverse">
+                <button id="mobile-menu-button" class="focus:outline-none">
+                <img src="./assets/hamburger-menu.png" alt="Menu" class="w-8 h-8">
+                </button>
+            </div>
+            </div>
+
+           
+
+        </div>
+    </nav>
+    <section class="relative  items-center mx-auto  h-[760px] lg:w-[1400px] bg-cover bg-center  container w-full "
+         style="background-image: url(./assets/hero-bg.png);">
+    <img src="./assets/hero-circle.png" alt="Microphone Circle"
+        class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-[80%]
+              w-80 h-80">
+    <img src="./assets/microphone.png" alt="microphone Image"
+        class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-[90%] pt-[8.33px] pb-[16.67px] pl-[41.67px] pr-[41.67px] w-[200px] h-[200px]">
+        <div class="absolute top-1/4 right-[36%] transform -translate-x-1/2 -translate-y-full
+                px-6 py-3 rounded-4xl font-bold text-black
+                bg-[#10cf49] shadow-lg text-center">New 
+        </div>
+
+    <div class=" absolute top-[calc(50%+140px)] left-1/2 transform -translate-x-1/2 text-center px-4">
+        <h1 class="text-5xl font-bold text-white mb-2">TechWave</h1>
+        <p class="text-white text-lg">
+            Your daily dose of tech insights, productivity hacks, and personal growth
+        </p><br>
+        <div class="flex gap-4 justify-center">
+        <button class="flex justify-between gap-2 px-6 py-3 rounded-3xl font-bold text-white
+                     bg-[linear-gradient(to_right,rgba(247,233,63,1),rgba(251,9,180,1),rgba(145,0,248,1))]
+                     hover:opacity-90 transition">
+                     <img src="./assets/spotify.png" alt="" class="w-[20px] h-[20px]">
+                    Listen on Spotify
+        </button>
+        <button class="flex justify-between gap-2 px-6 py-3 rounded-3xl font-bold text-green-500        border-2 border-green-500
+                     bg-transparent hover:bg-green-500 hover:text-white transition">
+                     <img src="./assets/message.png" alt="" class="w-[20px] h-[20px]">
+                    Subscribe
+        </button>
+    </div>
+    </div>
+</section>
+<section class="bg-[#1a0b2e] text-white py-20">
+  <div class="container mx-auto px-4 text-center max-w-3xl">
+    <h2 class="text-4xl font-bold mb-6">About the Podcast</h2>
+    <p class="text-[16px] mb-5">
+      TechWave is your go-to podcast for staying ahead in the fast-paced world of technology. 
+      We break down complex topics into digestible insights, explore productivity strategies that actually work, 
+      and share stories of personal growth from industry leaders.
+    </p>
+    <p class="text-[16px]">
+      Join thousands of young professionals and tech enthusiasts who start their day with TechWave.
+    </p>
+  </div>
+  <br><br><br>
+
+<div class="grid grid-cols-2 sm:grid-cols-4 justify-center gap-8">
+
+      <div class="flex flex-col items-center">
+        <span class="text-green-500 font-bold text-4xl">150k</span><br>
+        <span class="text-white text-lg">Monthly Listeners</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <span class="text-green-500 font-bold text-4xl">200+</span><br>
+        <span class="text-white text-lg">Episodes Published</span>
+      </div>
+      <div class="flex flex-col items-center">
+        <span class="text-green-500 font-bold text-4xl">4.9★</span><br>
+        <span class="text-white text-lg">Average Ratings</span>
+      </div>
+      <div class="flex flex-col items-center">
+        <span class="text-green-500 font-bold text-4xl">50+</span><br>
+        <span class="text-white text-lg">Industry Experts</span>
+      </div>
+
+    </div>
+</section>
+<section>
+  <section class="container mx-auto px-4 py-12">
+  <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+    <div class="bg-[#241046] text-white p-6 rounded-xl
+                sm:row-span-2 flex flex-col gap-4">
+      <img src="./assets/headphone.png" alt="icon" class="w-10 h-10">
+
+      <h3 class="text-xl font-bold">
+        Premium Audio Quality
+      </h3>
+
+      <p class="text-sm text-gray-300">
+        Experience crystal-clear sound with professional-grade recording equipment
+        and expert audio engineering. Every episode is mastered for optimal listening
+        across all devices and platforms.
+      </p>
+    </div>
+
+    <div class="bg-[#241046] text-white p-6 rounded-xl
+                sm:col-span-2 flex flex-col gap-4">
+      <img src="./assets/device.png" class="w-10 h-10">
+
+      <h3 class="text-xl font-bold">
+        Mobile Friendly
+      </h3>
+
+      <p class="text-sm text-gray-300">
+        Listen on the go with seamless mobile experience and offline downloads.
+      </p>
+    </div>
+
+  
+    <div class="bg-[#241046] text-white p-6 rounded-xl
+                sm:col-span-2 flex flex-col gap-4">
+      <img src="./assets/location.png" class="w-10 h-10">
+
+      <h3 class="text-xl font-bold">
+        Global Community
+      </h3>
+
+      <p class="text-sm text-gray-300">
+        Connect with tech enthusiasts from over 120 countries worldwide.
+      </p>
+    </div>
+
+
+    <div class="bg-[#241046] text-white p-6 rounded-xl
+                sm:col-span-2 flex flex-col gap-4">
+      <img src="./assets/resource.png" class="w-10 h-10">
+
+      <h3 class="text-xl font-bold">
+        Exclusive Interviews
+      </h3>
+
+      <p class="text-sm text-gray-300">
+        Get unprecedented access to industry titans, startup founders, and tech visionaries. Our host secures exclusive conversations you won't find anywhere else, diving deep into their journeys, failures, and success strategies.
+      </p>
+    </div>
+
+   
+    <div class="bg-[#241046] text-white p-6 rounded-xl flex flex-col gap-4">
+      <img src="./assets/resource.png" class="w-10 h-10">
+
+      <h3 class="text-xl font-bold">
+        Rich Resources
+      </h3>
+
+      <p class="text-sm text-gray-300">
+        Access show notes, transcripts, and additional learning materials for every episode.
+      </p>
+    </div>
+
+  </div>
+</section>
+  <section class="container mx-auto px-4 py-16">
+  <h2 class="text-white text-3xl font-bold text-center mb-10">
+    Featured Episodes
+  </h2>
+  <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
+    <div class="bg-[#241046] rounded-xl overflow-hidden">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/_9mTJ84uL1Q?si=o_6JmgdmLnVHmWO3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+      <div class="p-4">
+        <h3 class="text-white font-semibold text-lg mb-2">
+          Tailwind CSS Tutorial For Beginners in Hindi | Tailwind CSS in One Shot By Hitesh Choudhary
+        </h3>
+
+        <p class="text-gray-300 text-sm mb-3">
+          Tailwind CSS is a CSS framework that simplifies creating beautiful and responsive websites by providing pre-designed styles and utilities. Its utility classes quickly style HTML elements, covering typography, spacing, colors, and backgrounds. This allows developers to write clean and semantic HTML while streamlining the styling and layout approach.
+        </p>
+
+        <div class="flex items-center gap-2 text-green-500 text-sm">
+          <i class="fa-solid fa-clock"></i>
+          <span>12 min</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-[#241046] rounded-xl overflow-hidden">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/UvF56fPGVt4?si=a7oiE-5mlKAHqyfD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <div class="p-4">
+        <h3 class="text-white font-semibold text-lg mb-2">
+         02: The Utility-First Workflow – Tailwind CSS v2.0: From Zero to Production
+        </h3>
+
+        <p class="text-gray-300 text-sm mb-3">
+          Practical strategies to stay focused, efficient, and productive in tech careers.
+        </p>
+
+        <div class="flex items-center gap-2 text-green-500 text-sm">
+          <i class="fa-solid fa-clock"></i>
+          <span>18 min</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-[#241046] rounded-xl overflow-hidden">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/hX1zUdj4Dw4?si=H4OcZLCl3v2azedB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <div class="p-4">
+        <h3 class="text-white font-semibold text-lg mb-2">
+        
+        08: Optimizing for Production – Tailwind CSS v2.0: From Zero to Production
+        </h3>
+
+        <p class="text-gray-300 text-sm mb-3">
+          Lessons from industry leaders on growth, mindset, and career development.
+        </p>
+
+        <div class="flex items-center gap-2 text-green-500 text-sm">
+          <i class="fa-solid fa-clock"></i>
+          <span>22 min</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="container mx-auto px-4 py-16">
+  <h2 class="text-3xl sm:text-4xl font-bold text-white text-center mb-10">
+    Meet the Host
+  </h2>
+  <div class="bg-[#241046] rounded-xl shadow-lg p-6">
+
+    <div class="flex flex-col sm:flex-row  h-full items-center! sm:items-start gap-5">
+
+      <div class=" flex justify-center sm:justify-start">
+        <img src="./assets/host.png" alt="Host Image" class=" w-[250px] h-[250px]  sm:w-[100%] rounded-xl shadow-lg">
+      </div>
+      <div class="flex-1 flex flex-col h-full justify-center text-white items-center sm:items-start text-center sm:text-left mt-4 sm:mt-0">
+        <h3 class="text-2xl font-bold mb-2">Alex Kumar</h3>
+        <p class="text-gray-300 mb-4">
+          Tech entrepreneur, productivity expert, and lifelong learner. Alex has been in the tech industry for over 10 years, working with startups and Fortune 500 companies. Through TechWave, Alex shares insights from industry leaders and practical advice for anyone looking to grow in tech.
+        </p>
+        <div class="flex gap-4 mt-2 justify-center sm:justify-start">
+          <img src="./assets/linkedin.png" alt="LinkedIn" class="w-4 h-4">
+          <img src="./assets/x.png" alt="X" class="w-4 h-4">
+          <img src="./assets/instagram.png" alt="Instagram" class="w-4 h-4">
+          <img src="./assets/youtube.png" alt="YouTube" class="w-4 h-4">
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+</section>
+<footer class="relative bg-cover bg-center border-t-4 border-[#241046] text-white" 
+        style="background-image: url('./assets/footer-bg.png');">
+  <div class="bg-black/60">
+    <div class="container mx-auto px-4 py-16 flex flex-col items-center gap-8">
+      <h2 class="text-3xl sm:text-[50px] font-bold text-center">
+        <span>Tech</span>
+        <span class="bg-[linear-gradient(to_right,rgba(247,233,63,1),rgba(251,9,180,1),rgba(145,0,248,1))] bg-clip-text text-transparent">
+        Wave
+        </span>
+      </h2>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 mt-4 justify-items-center">
+        <a href="#" class="flex items-center gap-2 hover:opacity-90 transition">
+          <img src="./assets/spotify.png" alt="Spotify" class="w-6 h-6">
+          <span>Spotify</span>
+        </a>
+        <a href="#" class="flex items-center gap-2 hover:opacity-90 transition">
+          <img src="./assets/apple-podcast.png" alt="Apple Podcasts" class="w-6 h-6">
+          <span>Apple Podcasts</span>
+        </a>
+        <a href="#" class="flex items-center gap-2 hover:opacity-90 transition">
+          <img src="./assets/youtube.png" alt="YouTube" class="w-6 h-6">
+          <span>YouTube</span>
+        </a>
+        <a href="#" class="flex items-center gap-2 hover:opacity-90 transition">
+          <img src="./assets/twitter.png" alt="Twitter" class="w-6 h-6">
+          <span>Twitter</span>
+        </a>
+      </div>
+      <p class="text-gray-400 text-sm mt-6 text-center">
+        ©️ 2026 TechWave Podcast. All rights reserved.
+      </p>
+
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>
